@@ -1,5 +1,3 @@
-# 📘 Boas Práticas para Desenvolvimento iOS com SwiftUI  
-
 Bem-vindo à seção de **boas práticas** para o desenvolvimento do nosso aplicativo iOS usando **SwiftUI**. Este guia ajudará a manter um código organizado, modular e eficiente.  
 
 ## 🌟 **1. Estrutura do Projeto**  
